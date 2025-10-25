@@ -85,7 +85,14 @@ public class LoginTestOlder {
 		} // pauses here for 5 seconds before next code, add exception
 
 	}
+	public static void printTest () {
+		System.out.println("GIT test 1");
+		System.out.println("GIT test 2");
+		System.out.println("GIT test 3");
+		System.out.println("GIT test 4");
+		System.out.println("GIT test 5");
 
+	
 	public static void tearDown() {
 		// driver.close();
 		driver.quit();
